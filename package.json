@@ -22,8 +22,8 @@
     "three": "^0.171.0"
   },
   "devDependencies": {
-    "electron": "^33.0.0",
-    "electron-builder": "^25.1.8",
+    "electron": "^42.11.16",
+    "electron-builder": "^26.18.0",
     "resedit": "^1.7.2",
     "vite": "^6.0.0"
   },
