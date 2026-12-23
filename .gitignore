@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build & release outputs (regenerated via npm run build / npm run dist:win)
+dist/
+release/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+scratch/
+
+# Large binary installers (built locally with npm run dist:win or distributed via GitHub Releases)
+*.exe
+*.msi
+*.dmg
+*.blockmap

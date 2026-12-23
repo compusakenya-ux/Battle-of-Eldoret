@@ -1,0 +1,2 @@
+All fonts in this directory (Cinzel, Chakra Petch, Plus Jakarta Sans) are licensed under the SIL Open Font License, Version 1.1.
+Bundled locally for offline Electron / PWA / iOS execution.
